@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Team Task Tracker (Backend + React Frontend)
 
 Full-stack task tracker with a Node.js API and a React frontend. It includes JWT auth, role-based access control, server-enforced task transitions, MongoDB persistence, Redis caching, and Dockerized setup.
@@ -147,3 +148,7 @@ Included tests cover two critical flows:
 - Dockerized source code
 - README with setup/caching/design notes
 - Postman collection: `postman_collection.json`
+=======
+# Time_Tracker
+This is the time task tracker application with three modules, like ADMIN, MEMBER, and MANAGER.
+>>>>>>> 483669efa9364696ee72273c93f2f597e954de65
